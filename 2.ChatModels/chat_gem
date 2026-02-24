@@ -1,0 +1,8 @@
+from langchain_google_genai import ChatGoogleGenerativeAI
+from dotenv import load_dotenv
+load_dotenv()
+
+model = ChatGoogleGenerativeAI(model='Gemini 2.5 Flash')
+result = model.invoke('How does GEmiini API works exactly?')
+
+print(result.content)
